@@ -12,6 +12,6 @@ Starts a 25-minute countdown in your terminal.
 
 ## TODO
 
-- [ ] Add custum duration support
-- [ ] Add sound notifcation on finish
-- [ ] Add brake history logging
+- [ ] Add custom duration support
+- [ ] Add sound notification on finish
+- [ ] Add break history logging
